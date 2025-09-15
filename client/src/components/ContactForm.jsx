@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import { useToast } from "@/hooks/use-toast";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -13,23 +14,53 @@ export default function ContactForm() {
     subject: "",
     message: ""
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // TODO: Implement actual form submission logic
-    alert('Thank you for your message! We will get back to you soon.');
-    setFormData({
-      firstName: "",
-      lastName: "",
-      email: "",
-      subject: "",
-      message: ""
-    });
+    setIsSubmitting(true);
+    
+    try {
+      // Simulate form submission delay
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
+      // TODO: Implement actual form submission logic here
+      toast({
+        title: "Message Sent!",
+        description: "Thank you for your message! We will get back to you soon.",
+      });
+      
+      setFormData({
+        firstName: "",
+        lastName: "",
+        email: "",
+        subject: "",
+        message: ""
+      });
+    } catch (error) {
+      toast({
+        title: "Error",
+        description: "Failed to send message. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  // Social media links for ACM NCU
+  const socialMediaLinks = {
+    linkedin: "https://linkedin.com/company/acm-ncu",
+    github: "https://github.com/acm-ncu",
+    twitter: "https://twitter.com/acmncu",
+    instagram: "https://instagram.com/acm.ncu",
+    youtube: "https://youtube.com/@ACMNCU"
   };
 
   return (
@@ -61,6 +92,7 @@ export default function ContactForm() {
                     className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200" 
                     placeholder="John" 
                     required 
+                    disabled={isSubmitting}
                     data-testid="input-firstName"
                   />
                 </div>
@@ -75,6 +107,7 @@ export default function ContactForm() {
                     className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200" 
                     placeholder="Doe" 
                     required 
+                    disabled={isSubmitting}
                     data-testid="input-lastName"
                   />
                 </div>
@@ -91,6 +124,7 @@ export default function ContactForm() {
                   className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200" 
                   placeholder="john.doe@email.com" 
                   required 
+                  disabled={isSubmitting}
                   data-testid="input-email"
                 />
               </div>
@@ -106,6 +140,7 @@ export default function ContactForm() {
                   className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200" 
                   placeholder="I'd like to join ACM NCU" 
                   required 
+                  disabled={isSubmitting}
                   data-testid="input-subject"
                 />
               </div>
@@ -121,16 +156,18 @@ export default function ContactForm() {
                   className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-200 resize-none" 
                   placeholder="Tell us more about your interest in joining our chapter..." 
                   required 
+                  disabled={isSubmitting}
                   data-testid="input-message"
                 />
               </div>
               
               <Button 
                 type="submit" 
-                className="w-full px-6 py-3 bg-gradient-to-r from-primary to-secondary text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 transform hover:-translate-y-1"
+                disabled={isSubmitting}
+                className="w-full px-6 py-3 bg-gradient-to-r from-primary to-secondary text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 transform hover:-translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
                 data-testid="button-submit"
               >
-                Send Message
+                {isSubmitting ? "Sending..." : "Send Message"}
               </Button>
             </form>
           </div>
@@ -180,22 +217,103 @@ export default function ContactForm() {
             {/* Social Media */}
             <div className="glass-effect rounded-xl p-8 gradient-border" data-testid="social-media-section">
               <h3 className="text-2xl font-bold mb-6">Follow Us</h3>
-              <div className="flex space-x-4">
-                <a href="#" className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300" data-testid="social-linkedin">
-                  <Linkedin className="text-white text-xl" />
+              <div className="grid grid-cols-5 gap-4">
+                <a 
+                  href={socialMediaLinks.linkedin} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-linkedin"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300" data-testid="social-github">
-                  <Github className="text-white text-xl" />
+                <a 
+                  href={socialMediaLinks.github} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-github"
+                  aria-label="GitHub"
+                >
+                  <Github className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300" data-testid="social-twitter">
-                  <Twitter className="text-white text-xl" />
+                <a 
+                  href={socialMediaLinks.twitter} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-twitter"
+                  aria-label="Twitter"
+                >
+                  <Twitter className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300" data-testid="social-instagram">
-                  <Instagram className="text-white text-xl" />
+                <a 
+                  href={socialMediaLinks.instagram} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-instagram"
+                  aria-label="Instagram"
+                >
+                  <Instagram className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300" data-testid="social-youtube">
-                  <Youtube className="text-white text-xl" />
+                <a 
+                  href={socialMediaLinks.youtube} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-youtube"
+                  aria-label="YouTube"
+                >
+                  <Youtube className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
+              </div>
+              
+              {/* Social Media Handles */}
+              <div className="mt-6 space-y-2 text-sm text-muted-foreground">
+                <p><span className="font-medium">@ACMNCU</span> on all platforms</p>
+                <p>Follow us for updates on events, workshops, and opportunities!</p>
+              </div>
+            </div>
+
+            {/* YouTube Channel */}
+            <div className="glass-effect rounded-xl p-8 gradient-border" data-testid="youtube-section">
+              <h3 className="text-2xl font-bold mb-6">Our YouTube Channel</h3>
+              <div className="space-y-4">
+                <p className="text-muted-foreground">
+                  Check out our latest videos featuring workshops, events, and tech talks from industry experts.
+                </p>
+                
+                {/* YouTube Embed */}
+                <div className="relative w-full h-64 rounded-lg overflow-hidden bg-muted/20" data-testid="youtube-player">
+                  <iframe
+                    width="100%"
+                    height="100%"
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                    title="ACM NCU YouTube Channel"
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    className="absolute inset-0"
+                  />
+                </div>
+                
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="font-medium">ACM NCU Official</p>
+                    <p className="text-sm text-muted-foreground">1.2K subscribers</p>
+                  </div>
+                  <Button 
+                    variant="outline" 
+                    className="bg-red-600 hover:bg-red-700 text-white border-red-600 hover:border-red-700"
+                    onClick={() => window.open(socialMediaLinks.youtube, '_blank')}
+                    data-testid="subscribe-button"
+                  >
+                    <Youtube className="mr-2 h-4 w-4" />
+                    Subscribe
+                  </Button>
+                </div>
               </div>
             </div>
           </div>
