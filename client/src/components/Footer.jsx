@@ -18,16 +18,40 @@ export default function Footer() {
               Empowering the next generation of computer scientists through innovation, collaboration, and education.
             </p>
             <div className="flex space-x-3">
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200" data-testid="footer-social-linkedin">
+              <a 
+                href="https://linkedin.com/company/acm-ncu" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200" 
+                data-testid="footer-social-linkedin"
+              >
                 <Linkedin className="text-lg" />
               </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200" data-testid="footer-social-github">
+              <a 
+                href="https://github.com/acm-ncu" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200" 
+                data-testid="footer-social-github"
+              >
                 <Github className="text-lg" />
               </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200" data-testid="footer-social-twitter">
+              <a 
+                href="https://x.com/acmncu" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200" 
+                data-testid="footer-social-twitter"
+              >
                 <Twitter className="text-lg" />
               </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200" data-testid="footer-social-instagram">
+              <a 
+                href="https://www.instagram.com/acmncu/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200" 
+                data-testid="footer-social-instagram"
+              >
                 <Instagram className="text-lg" />
               </a>
             </div>

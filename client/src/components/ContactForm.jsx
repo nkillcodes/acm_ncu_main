@@ -220,7 +220,7 @@ export default function ContactForm() {
               <h3 className="text-2xl font-bold mb-6">Follow Us</h3>
               <div className="grid grid-cols-3 md:grid-cols-6 gap-4">
                 <a 
-                  href={socialMediaLinks.linkedin} 
+                  href="https://linkedin.com/company/acm-ncu"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -230,7 +230,7 @@ export default function ContactForm() {
                   <Linkedin className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
-                  href={socialMediaLinks.github} 
+                  href="https://github.com/acm-ncu"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -240,7 +240,7 @@ export default function ContactForm() {
                   <Github className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
-                  href={socialMediaLinks.twitter} 
+                  href="https://x.com/acmncu"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -250,7 +250,7 @@ export default function ContactForm() {
                   <Twitter className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
-                  href={socialMediaLinks.instagram} 
+                  href="https://www.instagram.com/acmncu/"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -260,7 +260,7 @@ export default function ContactForm() {
                   <Instagram className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
-                  href={socialMediaLinks.facebook} 
+                  href="https://www.facebook.com/acmncu/"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -270,7 +270,7 @@ export default function ContactForm() {
                   <Facebook className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
-                  href={socialMediaLinks.youtube} 
+                  href="https://www.youtube.com/@northcapuniversityacmstude7009"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
@@ -318,7 +318,7 @@ export default function ContactForm() {
                   <Button 
                     variant="outline" 
                     className="bg-red-600 hover:bg-red-700 text-white border-red-600 hover:border-red-700"
-                    onClick={() => window.open(socialMediaLinks.youtube, '_blank')}
+                    onClick={() => window.open('https://www.youtube.com/@northcapuniversityacmstude7009', '_blank')}
                     data-testid="subscribe-button"
                   >
                     <Youtube className="mr-2 h-4 w-4" />
