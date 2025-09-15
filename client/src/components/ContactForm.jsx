@@ -223,9 +223,13 @@ export default function ContactForm() {
                   href="https://linkedin.com/company/acm-ncu"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-linkedin"
-                  aria-label="LinkedIn"
+                  aria-label="Visit our LinkedIn page"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://linkedin.com/company/acm-ncu', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Linkedin className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
@@ -233,9 +237,13 @@ export default function ContactForm() {
                   href="https://github.com/acm-ncu"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-gray-700 to-gray-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-github"
-                  aria-label="GitHub"
+                  aria-label="Visit our GitHub page"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://github.com/acm-ncu', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Github className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
@@ -243,9 +251,13 @@ export default function ContactForm() {
                   href="https://x.com/acmncu"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-twitter"
-                  aria-label="Twitter"
+                  aria-label="Visit our Twitter page"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://x.com/acmncu', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Twitter className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
@@ -253,9 +265,13 @@ export default function ContactForm() {
                   href="https://www.instagram.com/acmncu/"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-instagram"
-                  aria-label="Instagram"
+                  aria-label="Visit our Instagram page"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://www.instagram.com/acmncu/', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Instagram className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
@@ -263,9 +279,13 @@ export default function ContactForm() {
                   href="https://www.facebook.com/acmncu/"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-facebook"
-                  aria-label="Facebook"
+                  aria-label="Visit our Facebook page"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://www.facebook.com/acmncu/', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Facebook className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
@@ -273,9 +293,13 @@ export default function ContactForm() {
                   href="https://www.youtube.com/@northcapuniversityacmstude7009"
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  className="w-12 h-12 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group cursor-pointer" 
                   data-testid="social-youtube"
-                  aria-label="YouTube"
+                  aria-label="Visit our YouTube channel"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    window.open('https://www.youtube.com/@northcapuniversityacmstude7009', '_blank', 'noopener,noreferrer');
+                  }}
                 >
                   <Youtube className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
