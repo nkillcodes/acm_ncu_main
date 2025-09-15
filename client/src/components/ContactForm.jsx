@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Phone, MapPin, Linkedin, Github, Twitter, Instagram, Youtube } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Github, Twitter, Instagram, Youtube, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -58,9 +58,10 @@ export default function ContactForm() {
   const socialMediaLinks = {
     linkedin: "https://linkedin.com/company/acm-ncu",
     github: "https://github.com/acm-ncu",
-    twitter: "https://twitter.com/acmncu",
-    instagram: "https://instagram.com/acm.ncu",
-    youtube: "https://youtube.com/@ACMNCU"
+    twitter: "https://x.com/acmncu",
+    facebook: "https://www.facebook.com/acmncu/",
+    instagram: "https://www.instagram.com/acmncu/",
+    youtube: "https://www.youtube.com/@northcapuniversityacmstude7009"
   };
 
   return (
@@ -217,7 +218,7 @@ export default function ContactForm() {
             {/* Social Media */}
             <div className="glass-effect rounded-xl p-8 gradient-border" data-testid="social-media-section">
               <h3 className="text-2xl font-bold mb-6">Follow Us</h3>
-              <div className="grid grid-cols-5 gap-4">
+              <div className="grid grid-cols-3 md:grid-cols-6 gap-4">
                 <a 
                   href={socialMediaLinks.linkedin} 
                   target="_blank" 
@@ -257,6 +258,16 @@ export default function ContactForm() {
                   aria-label="Instagram"
                 >
                   <Instagram className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
+                </a>
+                <a 
+                  href={socialMediaLinks.facebook} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center hover:transform hover:-translate-y-1 transition-all duration-300 group" 
+                  data-testid="social-facebook"
+                  aria-label="Facebook"
+                >
+                  <Facebook className="text-white text-xl group-hover:scale-110 transition-transform duration-200" />
                 </a>
                 <a 
                   href={socialMediaLinks.youtube} 

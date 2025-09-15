@@ -79,7 +79,7 @@ export default function Footer() {
         
         <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-muted-foreground" data-testid="footer-copyright">
-            © 2024 ACM NCU Student Chapter. All rights reserved.
+            © 2025 ACM NCU Student Chapter. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors duration-200 text-sm" data-testid="footer-privacy">Privacy Policy</a>

@@ -14,21 +14,21 @@ const blogs = [
     title: "Introduction to Machine Learning",
     excerpt: "A beginner's guide to understanding ML algorithms and their applications in real-world scenarios.",
     author: "Priya Patel",
-    date: "Dec 10, 2024"
+    date: "Dec 10, 2025"
   },
   {
     id: "2",
     title: "React Best Practices",
     excerpt: "Essential patterns and practices for building scalable React applications in modern web development.",
     author: "Rahul Kumar",
-    date: "Dec 8, 2024"
+    date: "Dec 8, 2025"
   },
   {
     id: "3",
     title: "Cybersecurity Fundamentals",
     excerpt: "Understanding the basics of cybersecurity and how to protect your applications from common threats.",
     author: "Vikram Joshi",
-    date: "Dec 5, 2024"
+    date: "Dec 5, 2025"
   }
 ];
 
@@ -37,21 +37,21 @@ const publications = [
     id: "1",
     title: "ACM Communications",
     description: "Latest research and developments in computing",
-    issue: "December 2024 Issue",
+    issue: "December 2025 Issue",
     cover: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=100"
   },
   {
     id: "2",
     title: "IEEE Computer Society",
     description: "Computer science and engineering insights",
-    issue: "November 2024 Issue",
+    issue: "November 2025 Issue",
     cover: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=100"
   },
   {
     id: "3",
     title: "Nature Computing",
     description: "Cutting-edge research in computational science",
-    issue: "October 2024 Issue",
+    issue: "October 2025 Issue",
     cover: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=100"
   }
 ];

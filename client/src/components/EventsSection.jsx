@@ -7,7 +7,7 @@ const upcomingEvents = [
     id: "1",
     title: "AI/ML Workshop Series",
     description: "Deep dive into machine learning algorithms with hands-on Python implementation.",
-    date: "Dec 15, 2024",
+    date: "Dec 15, 2025",
     location: "Computer Lab A",
     type: "Workshop",
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"

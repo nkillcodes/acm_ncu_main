@@ -12,8 +12,8 @@ export default function PastEventsGallery() {
       images: [
         {
           src: "https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
-          alt: "HackUtsav 2024 Opening Ceremony",
-          caption: "HackUtsav 2024 - Over 200 participants from 50+ colleges"
+          alt: "HackUtsav 2025 Opening Ceremony",
+          caption: "HackUtsav 2025 - Over 200 participants from 50+ colleges"
         },
         {
           src: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
@@ -65,7 +65,7 @@ export default function PastEventsGallery() {
         {
           src: "https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
           alt: "Industry Connect Event",
-          caption: "Industry Connect 2024 - 50+ companies and 300+ students"
+          caption: "Industry Connect 2025 - 50+ companies and 300+ students"
         },
         {
           src: "https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",

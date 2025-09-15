@@ -3,7 +3,7 @@ import { Trophy, Award, Laptop, Users, Medal, Star, MapPin, ChartLine, ArrowLeft
 const achievements = [
   {
     id: "1",
-    year: "2024",
+    year: "2025",
     title: "National Coding Championship",
     description: "Our team secured 1st place in the National Inter-University Coding Championship, competing against 150+ universities across India.",
     icon: "trophy",
@@ -14,7 +14,7 @@ const achievements = [
   },
   {
     id: "2",
-    year: "2024",
+    year: "2025",
     title: "Best Student Chapter Award",
     description: "Recognized as the \"Best ACM Student Chapter\" in North India for outstanding community engagement and technical activities.",
     icon: "award",
