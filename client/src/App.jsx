@@ -12,6 +12,7 @@ import Team from "@/pages/Team";
 import Achievements from "@/pages/Achievements";
 import Resources from "@/pages/Resources";
 import Contact from "@/pages/Contact";
+import Membership from "@/pages/Membership";
 
 function Router() {
   return (
@@ -24,6 +25,7 @@ function Router() {
       <Route path="/achievements" component={Achievements} />
       <Route path="/resources" component={Resources} />
       <Route path="/contact" component={Contact} />
+      <Route path="/membership" component={Membership} />
       <Route component={NotFound} />
     </Switch>
   );

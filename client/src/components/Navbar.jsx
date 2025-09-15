@@ -10,6 +10,7 @@ const navigationLinks = [
   { href: "/team", label: "Team" },
   { href: "/achievements", label: "Achievements" },
   { href: "/resources", label: "Resources" },
+  { href: "/membership", label: "Membership" },
   { href: "/contact", label: "Contact" },
 ];
 
